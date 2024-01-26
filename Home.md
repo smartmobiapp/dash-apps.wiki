@@ -1,4 +1,5 @@
-Bem vindo à Smart Mobi! 
+[Bem vindo](https://github.com/smartmobiapp/dash-apps/wiki/Home)
+
 A Smart Mobi é um sistema com aplicativos Android e iOS, que pode ser utilizado para transporte de passageiros e para entregas, por diferentes tipos de veículos (motos, carros), oferecer produtos e serviços através de parcerias com distribuidoras de gás e água, com plataforma de publicidade integrada e muito mais.
 
 Além das funcionalidades já disponíveis o desenvolvimento de outros tipos de parcerias e prestações de serviços está por vir. 
